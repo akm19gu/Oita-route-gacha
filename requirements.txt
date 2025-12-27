@@ -1,0 +1,5 @@
+﻿streamlit==1.52.2
+folium==0.20.0
+streamlit-folium==0.25.3
+networkx==3.6.1
+geopy==2.4.1
